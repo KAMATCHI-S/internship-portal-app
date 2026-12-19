@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin - Internship Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Admin</h1>
+    <a href="index.html">Back to portal</a>
+  </header>
+
+  <main>
+    <form id="loginForm">
+      <label>Admin key <input id="adminKey" type="password" required></label>
+      <button type="submit">Login</button>
+      <p id="loginStatus" role="alert"></p>
+    </form>
+
+    <div id="panel" hidden>
+      <form id="addForm">
+        <h2>Add internship</h2>
+        <label>Title <input id="title" required minlength="3" maxlength="100"></label>
+        <label>Company <input id="company" required minlength="2" maxlength="100"></label>
+        <label>Location <input id="location" maxlength="100"></label>
+        <label>Description <textarea id="description" maxlength="1000"></textarea></label>
+        <button type="submit">Add</button>
+        <p id="addStatus" role="alert"></p>
+      </form>
+
+      <h2>Internships</h2>
+      <div id="internList"></div>
+
+      <h2>Applications</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Internship</th><th>Name</th><th>Email</th><th>Phone</th><th>Message</th><th>Date</th></tr>
+          </thead>
+          <tbody id="appRows"></tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

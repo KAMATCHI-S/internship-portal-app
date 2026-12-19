@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internship Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Internship Portal</h1>
+    <a href="admin.html">Admin</a>
+  </header>
+
+  <main>
+    <p id="loading">Loading internships...</p>
+    <div id="list"></div>
+    <div id="pager">
+      <button id="prev">Previous</button>
+      <span id="pageInfo"></span>
+      <button id="next">Next</button>
+    </div>
+
+    <form id="appForm" hidden>
+      <h2 id="formTitle"></h2>
+      <input type="hidden" id="internshipId">
+      <label>Name <input id="name" required minlength="2" maxlength="100"></label>
+      <label>Email <input id="email" type="email" required></label>
+      <label>Phone <input id="phone" pattern="\d{10}" maxlength="10" placeholder="10 digits"></label>
+      <label>Message <textarea id="message" maxlength="500"></textarea></label>
+      <button type="submit">Submit application</button>
+      <p id="status" role="alert"></p>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
